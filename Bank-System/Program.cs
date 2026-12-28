@@ -89,7 +89,7 @@ class Program
 {
     static void Main(string[] args)
     {
-        Client giorgi = new Client("Giorgi", "Nizharadze", "57001050756",
+        Client giorgi = new Client("Giorgi", "Nizharadze", "57001001567",
             new Account("GE29TB1234567890123456", "GEL", 5000));
 
         Client nino = new Client("Nino", "Kapanadze", "01002054321",
